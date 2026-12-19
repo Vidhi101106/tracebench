@@ -1,0 +1,6 @@
+tick,state,position,target,command,fault,sensor_valid,estop,min_limit,max_limit
+0,MOVING,0,12,1,NONE,1,0,1,0
+1,MOVING,1,12,1,NONE,1,0,0,0
+2,MOVING,2,12,1,NONE,1,0,0,0
+3,MOVING,3,12,1,NONE,1,0,0,0
+4,FAULT,4,12,0,ESTOP,1,1,0,0
